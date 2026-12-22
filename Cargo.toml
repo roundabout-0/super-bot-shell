@@ -1,0 +1,25 @@
+[package]
+name = "super_bot"
+version = "0.1.0"
+edition = "2021"
+rust-version = "1.89"
+description = "Headless multi-bot Discord shell with drop-in modules and modular Axum API"
+publish = false
+
+[dependencies]
+axum = "0.8"
+deadpool-redis = "0.23.1"
+dotenvy = "0.15.7"
+rusqlite = { version = "0.43", features = ["bundled"] }
+rustls = { version = "0.23", default-features = false, features = ["ring"] }
+serde = { version = "1.0.230", features = ["derive"] }
+serde_json = "1.0.157"
+sqlx = { version = "0.8.6", default-features = false, features = ["runtime-tokio", "tls-rustls", "postgres"] }
+tokio = { version = "1.54.1", features = ["full"] }
+tower-http = { version = "0.7", features = ["cors", "trace"] }
+tracing = "0.1.44"
+tracing-subscriber = { version = "0.3.23", features = ["env-filter"] }
+twilight-cache-inmemory = "0.18.0"
+twilight-gateway = "0.18.0"
+twilight-http = "0.18.0"
+twilight-model = "0.18.0"

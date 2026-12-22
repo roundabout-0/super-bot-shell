@@ -1,0 +1,38 @@
+# Rust build artifacts (Cargo.lock is tracked for reproducible builds)
+/target/
+/ignored_directory
+/ignored_directory/*
+# Secrets & local environment files (keep .env.example templates)
+.env
+.env.*
+**/.env
+**/.env.*
+!.env.example
+!**/.env.example
+
+# Local build selector state
+.modules.toml
+
+# Local runtime databases & logs (keep folder structure via .gitkeep)
+/data/*
+!/data/.gitkeep
+/migrations/*
+!/migrations/.gitkeep
+
+
+# Private crates, scratch scripts, and drop-in modules (keep _template)
+/.crates/
+/other_scripts/
+/src/modules/*
+!/src/modules/_template_ping/
+!/src/modules/_template_ping/**
+!/src/modules/stats/
+!/src/modules/stats/**
+!/src/modules/commons/
+!/src/modules/commons/**
+
+# OS / IDE junk
+.DS_Store
+Thumbs.db
+.vscode/
+.idea/
